@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Kim's portfolio website. This is the main landing page. Please give some feedbacks !!"
+    />
+    <title>Kim's Portfolio</title>
+    <link href="./output.css" rel="stylesheet" />
+  </head>
+  <body>
+    <header class="bg-[#F3E3D0] shadow-md">
+      <nav class="container mx-auto px-6 py-6 flex items-center">
+        <div class="flex space-x-4">
+          <a
+            href="projs.html"
+            class="text-2xl text-gray-800 hover:text-[#81A6C6]"
+            >Projects</a
+          >
+          <a
+            href="https://www.linkedin.com/in/chukim/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="text-2xl text-gray-800 hover:text-[#81A6C6]"
+            >Connect</a
+          >
+          <a
+            href="resume.html"
+            class="text-2xl text-gray-800 hover:text-[#81A6C6]"
+            >Resume</a
+          >
+          <button
+            id="like-button"
+            class="border-2 flex justify-center rounded-lg px-2 py-2 text-2xl text-gray-800 hover:text-[#81A6C6]"
+          >
+            ♡
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <div class="flex flex-col justify-center min-h-screen py-15 p-8">
+      <div class="mx-auto my-10 mb-16">
+        <div class="flex items-center justify-between gap-12">
+          <div class="shrink-0">
+            <img
+              class="w-50 h-60 rounded-full shadow-md border-gray-300"
+              src="./images/me.jpeg"
+              alt="my pfp"
+            />
+          </div>
+
+          <div class="flex-1">
+            <h1 class="text-4xl font-serif text-gray-800">
+              Heyy! My name is Kim 😼 <br />
+              and welcome to my portfolio!
+            </h1>
+
+            <p class="mt-5 text-lg text-gray-600 max-w-md">
+              I'm a senior at UC Berkeley studying Computer Science and Data
+              Science. I'm a software engineer with a strong passion in turning
+              abstract ideas and drafts into real reliable products and
+              services!
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="container mx-auto max-w-5xl border-2 rounded-2xl p-8 border-[#81A6C6] bg-[#F3E3D0] flex flex-col md:flex-row gap-10"
+      >
+        <div class="flex-1">
+          <h2 class="text-3xl text-gray-800">What do I do?</h2>
+          <ul class="mt-5 space-y-6">
+            <li class="text-lg text-gray-600">
+              <b class="text-gray-800">Badminton:</b> I've been playing for
+              around 8 years! Catch me at RSF sometime :p
+            </li>
+            <li class="text-lg text-gray-600">
+              <b class="text-gray-800">Volleyball:</b> I'm also playing IM
+              Volleyball on Wednesdays. hkn&friends#1
+            </li>
+            <li class="text-lg text-gray-600">
+              <b class="text-gray-800">Photography:</b> I enjoy taking random
+              photos throughout the year. Peep some of them on da right :D
+            </li>
+          </ul>
+        </div>
+
+        <div class="grid grid-cols-3 gap-3 shrink-0 items-center">
+          <img
+            src="./images/la.jpg"
+            alt="LA"
+            class="w-52 h-96 object-cover rounded-xl border border-[#81A6C6] shadow-sm"
+          />
+          <img
+            src="./images/sf.jpeg"
+            alt="San Francisco"
+            class="w-48 h-96 object-cover rounded-xl border border-[#81A6C6] shadow-sm"
+          />
+          <img
+            src="./images/comms.jpg"
+            alt="comms"
+            class="w-52 h-96 object-cover rounded-xl border border-[#81A6C6] shadow-sm"
+          />
+        </div>
+      </div>
+    </div>
+
+    <form class="max-w-sm mx-auto">
+      <label for="message" class="block mb-2.5 text-sm font-medium text-heading"
+        >Any questions for me?</label
+      >
+      <textarea
+        id="message"
+        rows="4"
+        class="border mb-8 border-default-medium text-heading text-sm focus:ring-brand focus:border-brand block w-full p-3.5 shadow-xs placeholder:text-body rounded-2xl"
+        placeholder="Let me know here!"
+      ></textarea>
+    </form>
+    <script src="scripts.js" defer></script>
+  </body>
+</html>
